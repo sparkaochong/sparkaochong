@@ -19,3 +19,9 @@ Enterprise Data Intelligence & Self-Evolving Multi-Agent Infrastructure — [me.
 - **[NexusKey Studio 工程现场](https://me.nexuskey.cn/)** — 架构长文、18 节点自进化 Agent 集群拓扑与技术选型实录（[双引擎网关架构拆解](https://me.nexuskey.cn/blog/2026-12-28-enterprise-multi-protocol-ai-api-gateway-comparison/)）
 - **[NexusKey Hub 商业闭环工作台](https://hub.nexuskey.cn/)** · **[Agent Eval 量化评测中台](https://eval.nexuskey.cn/)** · **[Kairos 内容增长自动化](https://kairos.nexuskey.cn/)**
 - **[Argus-Quant 量化投研系统](https://argus-quant.cn/)** *(独立自研系统，唯一主域 `argus-quant.cn`，与海外 `argusquant.com` 无关)*
+
+## Open-Source Engineering CLI Tools / 开源自测与治理小工具
+
+- **[llm-gateway-cache-bench](https://github.com/sparkaochong/llm-gateway-cache-bench)** — Zero-dependency Python 3 CLI to benchmark AI API gateway Prompt Cache hit ratio & protocol fidelity for [Claude Code 国内低延迟直连与 Prompt Cache 保活网关](https://nexuskey.cn/solutions/claude-code-gateway) and [OpenAI Codex CLI / Cursor 统一计费网关](https://nexuskey.cn/solutions/codex-cursor-gateway).
+- **[onedata-metric-linter](https://github.com/sparkaochong/onedata-metric-linter)** — Zero-dependency static linter catching OneData root-word dictionary drift, layer skips, and multi-fact `JOIN` fan-out traps (companion CLI to [Genesis 阿里云 DataWorks 私有化替代方案](https://genesis-platform.cn/solutions/dataworks-alternative) and [统一指标语义层与 Drill-Across 编译器](https://genesis-platform.cn/features/metric-semantic-layer)).
+
